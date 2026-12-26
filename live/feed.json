@@ -1,0 +1,29 @@
+{
+ "title": "Ukraine & Moldova: the last EU accession talks open",
+ "subtitle": "EU–Ukraine Accession Conference · live from the Europa building, Brussels",
+ "updated": "18 Dec, 08:50 Brussels",
+ "audio": "en",
+ "credit": "Live feed: European Commission · EBS",
+ "stream": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8?languages=int,en,&language=int",
+ "headlines": [
+  {"flag": "🇺🇦", "cc": "ua", "outlet": "Ukrainska Pravda", "country": "Ukraine", "text": "EU agrees to open clusters 4 and 5 for Ukraine and Moldova on 18 December"},
+  {"flag": "🇷🇺", "cc": "ru", "outlet": "TASS", "country": "Russia", "text": "Hungary agrees to open all clusters in Ukraine's EU accession talks — PM", "note": "Russian state media"},
+  {"flag": "🇪🇺", "cc": "eu", "outlet": "Euronews", "country": "EU", "text": "Ukraine and Moldova inch toward opening all EU negotiation clusters"},
+  {"flag": "🇺🇸", "cc": "us", "outlet": "HNGN", "country": "USA", "text": "EU Clears Ukraine, Moldova to Open Final Accession Clusters"},
+  {"flag": "🇺🇦", "cc": "ua", "outlet": "European Pravda", "country": "Ukraine", "text": "Hungarian PM explains why he opened last two negotiating clusters for Ukraine"},
+  {"flag": "🇺🇦", "cc": "ua", "outlet": "Glavnoe", "country": "Ukraine", "text": "Ukraine's EU accession breakthrough: Zelenskyy outlines next goal for 2027"}
+ ],
+ "facts": [
+  "Today the EU formally opens clusters 4 and 5 for Ukraine and Moldova: all six negotiating clusters will then be open.",
+  "Cluster 4: Green Agenda and Sustainable Connectivity. Cluster 5: Resources, Agriculture and Cohesion.",
+  "Hungary's PM Péter Magyar lifted the veto overnight on 16–17 December (European Pravda).",
+  "Magyar: \"this in no way implies an accelerated process for EU accession\" (TASS).",
+  "The conference is chaired by Ireland's European affairs minister Thomas Byrne; Ireland holds the EU presidency."
+ ],
+ "ticker": [
+  "LIVE from Brussels: EU accession talks with Ukraine and Moldova",
+  "Breakthrough or no fast track? How is your country covering it? Tell us in the comments",
+  "Same story. Different headlines.",
+  "Follow Other Headlines for the other headline"
+ ]
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Other Headlines · LIVE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
+<style>
+  :root{--navy:#0b1a33;--navy2:#13264a;--red:#e02b36;--gold:#f2b94b;--cream:#f6efe2;--mute:#9fb0cc}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#000;color:var(--cream);font-family:Inter,system-ui,sans-serif;overflow:hidden}
+  body{display:flex;justify-content:center;height:100dvh}
+  #stage{container-type:inline-size;background:var(--navy);width:min(100vw,calc(100dvh*9/16));height:100dvh;display:flex;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) 12px max(10px,env(safe-area-inset-bottom));overflow:hidden}
+  header{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .brand{font-family:"Archivo Black";font-size:15px;letter-spacing:.5px;color:var(--gold)}
+  .live{background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:3px 8px;border-radius:4px;display:flex;align-items:center;gap:5px}
+  .live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+  @keyframes blink{50%{opacity:.25}}
+  .clock{margin-left:auto;font-weight:700;font-size:12px;color:var(--mute)}
+  h1{font-family:"Archivo Black";font-size:clamp(18px,7.5cqw,40px);line-height:1.05;margin:2px 0 2px}
+  .sub{font-size:13px;color:var(--mute);font-weight:600;margin-bottom:8px}
+  .vwrap{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;flex:none;border:2px solid var(--navy2)}
+  video{width:100%;height:100%;object-fit:contain;background:#000}
+  .credit{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.65);font-size:10px;font-weight:600;padding:2px 6px;border-radius:3px}
+  .tap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:rgba(11,26,51,.85);font-weight:800;font-size:16px;cursor:pointer}
+  .tap small{font-weight:600;font-size:12px;color:var(--mute)}
+  .aud{position:absolute;right:6px;top:6px;background:rgba(0,0,0,.65);color:#fff;border:0;font:700 10px Inter;padding:3px 7px;border-radius:3px}
+  .sec{display:flex;align-items:center;gap:8px;margin:10px 0 6px}
+  .sec b{background:var(--red);color:#fff;font-family:"Archivo Black";font-size:13px;padding:3px 8px;letter-spacing:.3px}
+  .sec span{font-size:11px;color:var(--mute);font-weight:600}
+  #cards{flex:1;min-height:0;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+  .card{background:var(--navy2);border-left:5px solid var(--gold);border-radius:6px;padding:9px 11px}
+  .card img{width:22px;height:15px;border-radius:2px;object-fit:cover}
+  .card .who{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:.3px}
+  .card .who em{font-style:normal;color:var(--mute);font-weight:600;text-transform:none}
+  .card .hl{font-size:clamp(13px,4.6cqw,24px);font-weight:700;line-height:1.25;margin-top:3px}
+  .card .note{font-size:10px;color:var(--mute);margin-top:3px;font-weight:600}
+  #fact{background:var(--cream);color:var(--navy);font-weight:800;font-size:13px;padding:7px 10px;border-radius:5px;margin-top:8px;min-height:34px}
+  #fact::before{content:"FACT  ";color:var(--red);font-family:"Archivo Black"}
+  .ticker{margin-top:7px;background:var(--red);color:#fff;font-weight:800;font-size:13px;white-space:nowrap;overflow:hidden;border-radius:4px}
+  .ticker div{display:inline-block;padding:6px 0;animation:tick 28s linear infinite;padding-left:100%}
+  @keyframes tick{to{transform:translateX(-100%)}}
+  footer{font-size:9.5px;color:var(--mute);text-align:center;margin-top:5px;font-weight:600}
+</style>
+</head>
+<body>
+<div id="stage">
+<header><span class="brand">OTHER HEADLINES</span><span class="live"><i></i>LIVE</span><span class="clock" id="clock"></span></header>
+<h1 id="title">Loading…</h1>
+<div class="sub" id="subtitle"></div>
+<div class="vwrap">
+  <video id="v" playsinline></video>
+  <div class="credit" id="credit">Live feed: European Commission · EBS</div>
+  <button class="aud" id="aud" style="display:none"></button>
+  <div class="tap" id="tap">▶ Tap to start the live feed<small>sound on · keep this screen open</small></div>
+</div>
+<div class="sec"><b>HOW THE WORLD HEADLINES IT</b><span id="upd"></span></div>
+<div id="cards"></div>
+<div id="fact"></div>
+<div class="ticker"><div id="tick"></div></div>
+<footer>Same story. Different headlines. · Headlines quoted verbatim, curated with AI tools</footer>
+</div>
+<script>
+const API='https://api.github.com/repos/Effero125/other-headlines-media/contents/live/feed.json?ref=main';
+let feed=null, hi=0, fi=0, hls=null, streamUrl=null;
+const $=id=>document.getElementById(id);
+function tz(){try{return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Brussels',hour:'2-digit',minute:'2-digit'}).format(new Date())+' Brussels'}catch(e){return''}}
+setInterval(()=>$('clock').textContent=tz(),1000);
+async function load(){
+  try{
+    const r=await fetch(API+'&t='+Date.now(),{headers:{Accept:'application/vnd.github.raw'},cache:'no-store'});
+    if(!r.ok) return;
+    const f=await r.json();
+    const first=!feed; feed=f;
+    $('title').textContent=f.title||''; $('subtitle').textContent=f.subtitle||'';
+    $('credit').textContent=f.credit||'Live feed: European Commission · EBS';
+    $('tick').textContent=(f.ticker||[]).join('   ◆   ');
+    $('upd').textContent=f.updated?('updated '+f.updated):'';
+    if(f.stream && f.stream!==streamUrl){streamUrl=f.stream; if(!first||hls) start(false);}
+    if(first){showCards(); showFact();}
+  }catch(e){}
+}
+function showCards(){
+  const H=(feed&&feed.headlines)||[]; const box=$('cards'); box.innerHTML='';
+  if(!H.length) return;
+  const n=Math.min(3,H.length);
+  for(let k=0;k<n;k++){
+    const h=H[(hi+k)%H.length]; const d=document.createElement('div'); d.className='card';
+    d.innerHTML=`<div class="who">${h.cc?`<img src="https://flagcdn.com/w40/${h.cc}.png" alt="">`:(h.flag||'')} ${h.outlet||''} <em>${h.country||''}</em></div><div class="hl">“${h.text||''}”</div>${h.note?`<div class="note">${h.note}</div>`:''}`;
+    box.appendChild(d);
+  }
+  hi=(hi+n)%H.length;
+}
+function showFact(){const F=(feed&&feed.facts)||[]; $('fact').style.display=F.length?'block':'none'; if(F.length){$('fact').textContent=F[fi%F.length]; fi++;}}
+setInterval(showCards,12000); setInterval(showFact,9000);
+setInterval(load,75000); load();
+function pickAudio(pref){
+  if(!hls||!hls.audioTracks||!hls.audioTracks.length) return;
+  const T=hls.audioTracks; let i=T.findIndex(t=>(t.lang||'').startsWith(pref)); if(i<0) i=0; hls.audioTrack=i;
+  const b=$('aud'); b.style.display=T.length>1?'block':'none';
+  b.textContent=(T[i].lang||'').startsWith('en')?'AUDIO: ENGLISH':'AUDIO: ORIGINAL';
+}
+function start(fromTap){
+  const v=$('v'); const url=streamUrl||'https://streams.prd.commavservices.eu/live/ebs/index.m3u8?languages=int,en,&language=int';
+  if(hls){hls.destroy();hls=null}
+  if(window.Hls && Hls.isSupported()){
+    hls=new Hls({liveSyncDurationCount:3});
+    hls.loadSource(url); hls.attachMedia(v);
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{})});
+    hls.on(Hls.Events.AUDIO_TRACKS_UPDATED,()=>pickAudio((feed&&feed.audio)||'en'));
+    hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){setTimeout(()=>start(false),5000)}});
+  } else { v.src=url; v.play().catch(()=>{}); }
+  if(fromTap) $('tap').style.display='none';
+}
+$('tap').onclick=()=>start(true);
+$('aud').onclick=()=>{if(!hls)return; const cur=hls.audioTracks[hls.audioTrack]; pickAudio((cur.lang||'').startsWith('en')?'qaa':'en');};
+</script>
+</body>
+</html>

@@ -1,0 +1,1887 @@
+1
+00:00:00,300 --> 00:00:02,520
+Twenty twenty-six was loud.
+
+2
+00:00:02,540 --> 00:00:04,120
+A war with Iran.
+
+3
+00:00:04,140 --> 00:00:06,040
+A president captured in the middle of the
+
+4
+00:00:06,060 --> 00:00:08,040
+night. An election that flipped
+
+5
+00:00:08,060 --> 00:00:10,600
+Washington. A World Cup final watched
+
+6
+00:00:10,620 --> 00:00:12,090
+around the planet.
+
+7
+00:00:12,140 --> 00:00:14,600
+Tonight, we count down the ten loudest
+
+8
+00:00:14,620 --> 00:00:16,050
+stories of the year.
+
+9
+00:00:16,140 --> 00:00:17,240
+Not our opinion.
+
+10
+00:00:17,260 --> 00:00:19,200
+The ranking follows how much the world
+
+11
+00:00:19,220 --> 00:00:21,160
+talked about them, measured by the media
+
+12
+00:00:21,180 --> 00:00:23,640
+monitoring firm Onclusive across social
+
+13
+00:00:23,660 --> 00:00:25,090
+and mainstream media.
+
+14
+00:00:25,180 --> 00:00:27,400
+And for each one, we ask the question this
+
+15
+00:00:27,420 --> 00:00:29,000
+channel always asks.
+
+16
+00:00:29,020 --> 00:00:31,240
+Same story. Different headlines.
+
+17
+00:00:31,260 --> 00:00:34,040
+How did Washington, Moscow, Beijing, the
+
+18
+00:00:34,060 --> 00:00:35,960
+Gulf and Europe tell it?
+
+19
+00:00:35,980 --> 00:00:37,880
+Number ten is the biggest.
+
+20
+00:00:37,900 --> 00:00:39,560
+We start with number one.
+
+21
+00:00:39,580 --> 00:00:41,170
+Stay to the end, and tell us in the
+
+22
+00:00:41,220 --> 00:00:43,160
+comments if we got the order right.
+
+23
+00:00:43,180 --> 00:00:45,520
+This is twenty twenty-six, in other
+
+24
+00:00:45,540 --> 00:00:46,450
+headlines.
+
+25
+00:00:47,220 --> 00:00:49,120
+Number one. The A.I.
+
+26
+00:00:49,140 --> 00:00:51,840
+boom, and the man at its centre.
+
+27
+00:00:51,860 --> 00:00:53,850
+In twenty twenty-six, artificial
+
+28
+00:00:54,020 --> 00:00:56,280
+intelligence stopped being a tech story.
+
+29
+00:00:56,300 --> 00:00:58,530
+It became a story about power.
+
+30
+00:00:58,580 --> 00:01:00,640
+Electric power, for the giant data
+
+31
+00:01:00,660 --> 00:01:03,520
+centres. And political power, over who
+
+32
+00:01:03,540 --> 00:01:04,850
+gets the chips.
+
+33
+00:01:04,980 --> 00:01:07,800
+No company sat closer to that than Nvidia.
+
+34
+00:01:07,820 --> 00:01:10,360
+And in November, its story turned into a
+
+35
+00:01:10,380 --> 00:01:13,520
+drama. On November twelfth, Jensen Huang,
+
+36
+00:01:13,540 --> 00:01:15,960
+Nvidia's co-founder and chief executive,
+
+37
+00:01:15,980 --> 00:01:18,320
+resigned. China's state broadcaster
+
+38
+00:01:18,340 --> 00:01:20,880
+C.G.T.N. reported that he left after the
+
+39
+00:01:20,900 --> 00:01:23,120
+board raised concerns about his personal
+
+40
+00:01:23,140 --> 00:01:25,760
+conduct. Eleven days later, on November
+
+41
+00:01:25,780 --> 00:01:28,450
+twenty-third, the board reinstated him.
+
+42
+00:01:28,500 --> 00:01:30,880
+The stock jumped about thirty-one percent
+
+43
+00:01:30,900 --> 00:01:32,010
+in a single day.
+
+44
+00:01:32,340 --> 00:01:34,010
+Then the President spoke.
+
+45
+00:01:34,260 --> 00:01:37,200
+Fox News headlined: "Trump 'directly and
+
+46
+00:01:37,220 --> 00:01:39,520
+indirectly' intervened to get Nvidia's
+
+47
+00:01:39,540 --> 00:01:42,480
+C.E.O. reinstated, POTUS says." In
+
+48
+00:01:42,500 --> 00:01:44,770
+Washington, not everyone cheered.
+
+49
+00:01:44,820 --> 00:01:47,440
+Democratic Senator Ruben Gallego told Fox
+
+50
+00:01:47,460 --> 00:01:50,200
+News: "This is as close to socialism,
+
+51
+00:01:50,220 --> 00:01:52,560
+communism as I've ever seen." And in
+
+52
+00:01:52,580 --> 00:01:55,360
+Beijing, China's Global Times, a newspaper
+
+53
+00:01:55,380 --> 00:01:57,280
+run by the Communist Party, saw a
+
+54
+00:01:57,300 --> 00:02:00,160
+different story entirely: "US politicians
+
+55
+00:02:00,180 --> 00:02:02,560
+push stricter chip curbs on China amid
+
+56
+00:02:02,580 --> 00:02:05,570
+Jensen Huang's return." One company.
+
+57
+00:02:05,620 --> 00:02:07,760
+In America, a fight about the President
+
+58
+00:02:07,780 --> 00:02:08,880
+and the market.
+
+59
+00:02:08,900 --> 00:02:11,520
+In China, a fight about chips, and who is
+
+60
+00:02:11,540 --> 00:02:12,850
+allowed to have them.
+
+61
+00:02:12,980 --> 00:02:15,920
+What it meant: in twenty twenty-six, A.I.
+
+62
+00:02:15,940 --> 00:02:17,920
+chips became something like oil.
+
+63
+00:02:17,940 --> 00:02:20,450
+Whoever controls them, shapes the future.
+
+64
+00:02:20,500 --> 00:02:22,440
+Which brings us to our next story, where
+
+65
+00:02:22,460 --> 00:02:25,200
+the Earth itself reminded everyone who is
+
+66
+00:02:25,220 --> 00:02:26,650
+really in charge.
+
+67
+00:02:27,420 --> 00:02:30,690
+Number two. The year the Earth hit back.
+
+68
+00:02:31,260 --> 00:02:33,800
+On the evening of June twenty-fourth, two
+
+69
+00:02:33,820 --> 00:02:35,800
+powerful earthquakes struck northern
+
+70
+00:02:35,820 --> 00:02:38,840
+Venezuela. A magnitude seven point two,
+
+71
+00:02:38,860 --> 00:02:41,360
+and then, just thirty-nine seconds later,
+
+72
+00:02:41,380 --> 00:02:43,840
+a magnitude seven point five.
+
+73
+00:02:43,860 --> 00:02:46,120
+The United States Geological Survey called
+
+74
+00:02:46,140 --> 00:02:47,240
+it a doublet.
+
+75
+00:02:47,260 --> 00:02:49,640
+The strongest quake to hit Venezuela since
+
+76
+00:02:49,660 --> 00:02:51,320
+nineteen hundred.
+
+77
+00:02:51,340 --> 00:02:53,160
+The coastal state of La Guaira, and the
+
+78
+00:02:53,180 --> 00:02:55,800
+capital, Caracas, were hit hardest.
+
+79
+00:02:55,820 --> 00:02:57,960
+The first count was in the dozens.
+
+80
+00:02:57,980 --> 00:02:59,560
+Then the hundreds.
+
+81
+00:02:59,580 --> 00:03:01,760
+By late August, the official death toll
+
+82
+00:03:01,780 --> 00:03:04,640
+had passed six and a half thousand.
+
+83
+00:03:04,660 --> 00:03:07,040
+Two months later, on August twenty-sixth,
+
+84
+00:03:07,060 --> 00:03:09,640
+disaster struck again, this time in the
+
+85
+00:03:09,660 --> 00:03:12,560
+Himalayas. Part of a glacier broke away,
+
+86
+00:03:12,580 --> 00:03:14,960
+at about five thousand two hundred metres,
+
+87
+00:03:14,980 --> 00:03:17,240
+and plunged around twelve hundred metres
+
+88
+00:03:17,260 --> 00:03:19,720
+into a valley on the border between Nepal
+
+89
+00:03:19,740 --> 00:03:21,280
+and China's Tibet.
+
+90
+00:03:21,300 --> 00:03:24,600
+A torrent of ice, mud and rock swept down
+
+91
+00:03:24,620 --> 00:03:26,080
+the Trishuli river.
+
+92
+00:03:26,100 --> 00:03:28,520
+By the end of August, Nepal counted seven
+
+93
+00:03:28,540 --> 00:03:30,760
+hundred and eighty-one dead, and more than
+
+94
+00:03:30,780 --> 00:03:33,000
+two and a half thousand missing.
+
+95
+00:03:33,020 --> 00:03:35,600
+The headlines told two different stories.
+
+96
+00:03:35,620 --> 00:03:37,840
+Thailand's newspaper The Nation asked
+
+97
+00:03:37,860 --> 00:03:40,480
+about the cause: "Climate change examined
+
+98
+00:03:40,500 --> 00:03:42,520
+after deadly Nepal-Tibet glacier
+
+99
+00:03:42,540 --> 00:03:45,000
+collapse." China's state news agency
+
+100
+00:03:45,020 --> 00:03:48,040
+Xinhua reported its own numbers for Tibet,
+
+101
+00:03:48,060 --> 00:03:49,720
+three dead and five hundred and
+
+102
+00:03:49,740 --> 00:03:52,040
+fifty-eight missing in the first days.
+
+103
+00:03:52,060 --> 00:03:54,600
+And Al Jazeera led with the scale: "Death
+
+104
+00:03:54,620 --> 00:03:57,000
+toll nears eight hundred after Himalayan
+
+105
+00:03:57,020 --> 00:03:59,800
+glacier collapse." What it meant: two
+
+106
+00:03:59,820 --> 00:04:02,760
+disasters, on two continents, two months
+
+107
+00:04:02,780 --> 00:04:05,400
+apart. And in both, the same question
+
+108
+00:04:05,420 --> 00:04:08,050
+afterwards. Were the warnings there?
+
+109
+00:04:08,820 --> 00:04:09,770
+Number three.
+
+110
+00:04:09,940 --> 00:04:11,370
+The Epstein files.
+
+111
+00:04:11,700 --> 00:04:14,000
+On January thirtieth, the United States
+
+112
+00:04:14,020 --> 00:04:15,680
+Justice Department released what it
+
+113
+00:04:15,700 --> 00:04:18,560
+described as its last major batch of files
+
+114
+00:04:18,580 --> 00:04:20,960
+on Jeffrey Epstein, the convicted sex
+
+115
+00:04:20,980 --> 00:04:22,880
+offender who died in jail in twenty
+
+116
+00:04:22,900 --> 00:04:26,400
+nineteen. The numbers were enormous.
+
+117
+00:04:26,420 --> 00:04:28,800
+More than three million pages.
+
+118
+00:04:28,820 --> 00:04:31,040
+More than two thousand videos.
+
+119
+00:04:31,060 --> 00:04:34,080
+One hundred and eighty thousand images.
+
+120
+00:04:34,100 --> 00:04:35,760
+It came more than a month after the
+
+121
+00:04:35,780 --> 00:04:38,280
+deadline set by Congress, in a law signed
+
+122
+00:04:38,300 --> 00:04:39,920
+by President Trump.
+
+123
+00:04:39,940 --> 00:04:42,090
+The media monitoring firm Onclusive
+
+124
+00:04:42,180 --> 00:04:44,920
+counted nearly seventeen million mentions
+
+125
+00:04:44,940 --> 00:04:47,400
+of the files on that single day.
+
+126
+00:04:47,420 --> 00:04:50,090
+And the headlines split straight away.
+
+127
+00:04:50,140 --> 00:04:51,040
+America's C.B.S.
+
+128
+00:04:51,060 --> 00:04:54,080
+News went for the size: "Massive trove of
+
+129
+00:04:54,100 --> 00:04:56,650
+Epstein files released by D.O.J.,
+
+130
+00:04:56,780 --> 00:04:58,720
+including three million documents and
+
+131
+00:04:58,740 --> 00:05:00,480
+photos." A.B.C.
+
+132
+00:05:00,500 --> 00:05:02,560
+News led with the politics, quoting the
+
+133
+00:05:02,580 --> 00:05:05,280
+Deputy Attorney General, Todd Blanche:
+
+134
+00:05:05,300 --> 00:05:08,160
+"D.O.J. releasing three M pages of Epstein
+
+135
+00:05:08,180 --> 00:05:11,280
+files, 'didn't protect' Trump, deputy A.G.
+
+136
+00:05:11,300 --> 00:05:14,000
+says." And survivors of Epstein's abuse
+
+137
+00:05:14,020 --> 00:05:15,850
+had a different headline again.
+
+138
+00:05:15,940 --> 00:05:19,120
+C.B.S. reported: "Survivors blast Justice
+
+139
+00:05:19,140 --> 00:05:21,880
+Department over Epstein file redactions:
+
+140
+00:05:21,900 --> 00:05:25,160
+'Egregious'." In Canada, Global News kept
+
+141
+00:05:25,180 --> 00:05:27,920
+it simple: "Epstein files: Millions of
+
+142
+00:05:27,940 --> 00:05:30,570
+documents and pages released by D.O.J."
+
+143
+00:05:31,060 --> 00:05:33,240
+Three million pages.
+
+144
+00:05:33,260 --> 00:05:35,520
+And for many readers, still no clear
+
+145
+00:05:35,540 --> 00:05:37,440
+answer to the question everyone was
+
+146
+00:05:37,460 --> 00:05:39,970
+asking: who knew what?
+
+147
+00:05:40,180 --> 00:05:42,720
+What it meant: the files did not end the
+
+148
+00:05:42,740 --> 00:05:45,520
+story. They became part of it, and part of
+
+149
+00:05:45,540 --> 00:05:47,920
+the anger voters carried all the way to
+
+150
+00:05:47,940 --> 00:05:48,810
+November.
+
+151
+00:05:49,580 --> 00:05:52,050
+Number four. Trump and Xi.
+
+152
+00:05:52,460 --> 00:05:54,680
+In late September, China's leader Xi
+
+153
+00:05:54,700 --> 00:05:57,240
+Jinping came to Washington for a three-day
+
+154
+00:05:57,260 --> 00:05:59,250
+summit with President Donald Trump.
+
+155
+00:05:59,500 --> 00:06:01,170
+There was a lot of ceremony.
+
+156
+00:06:01,340 --> 00:06:03,480
+A visit to the National Archives.
+
+157
+00:06:03,500 --> 00:06:04,920
+Tea at the White House.
+
+158
+00:06:04,940 --> 00:06:06,130
+A state dinner.
+
+159
+00:06:06,220 --> 00:06:07,330
+And the results?
+
+160
+00:06:07,420 --> 00:06:10,120
+The Associated Press headlined: "China and
+
+161
+00:06:10,140 --> 00:06:12,280
+U.S. agree to establish A.I.
+
+162
+00:06:12,300 --> 00:06:14,440
+safety channel and continue trade and
+
+163
+00:06:14,460 --> 00:06:17,320
+military talks." The two sides agreed to
+
+164
+00:06:17,340 --> 00:06:19,320
+set up a channel for handling incidents
+
+165
+00:06:19,340 --> 00:06:21,480
+involving artificial intelligence, to
+
+166
+00:06:21,500 --> 00:06:23,320
+speed up work on military crisis
+
+167
+00:06:23,340 --> 00:06:25,800
+communications, and to keep working on a
+
+168
+00:06:25,820 --> 00:06:28,130
+pledge to cut tariffs on around thirty
+
+169
+00:06:28,220 --> 00:06:29,810
+billion dollars of goods.
+
+170
+00:06:30,140 --> 00:06:32,130
+But the A.P. was also blunt.
+
+171
+00:06:32,380 --> 00:06:34,360
+"The summit produced no major
+
+172
+00:06:34,380 --> 00:06:37,240
+breakthroughs." Qatar's Al Jazeera put the
+
+173
+00:06:37,260 --> 00:06:40,120
+White House in its headline: "China, U.S.
+
+174
+00:06:40,140 --> 00:06:42,760
+to open A.I. 'communication channel' after
+
+175
+00:06:42,780 --> 00:06:45,320
+summit, White House says." And it reported
+
+176
+00:06:45,340 --> 00:06:47,800
+what China's state agency Xinhua chose to
+
+177
+00:06:47,820 --> 00:06:51,000
+highlight. Xi urged Trump to "handle the
+
+178
+00:06:51,020 --> 00:06:53,920
+Taiwan issue prudently." Bangladesh's
+
+179
+00:06:53,940 --> 00:06:55,970
+Dhaka Tribune summed up the mood.
+
+180
+00:06:56,220 --> 00:06:58,920
+Xi's visit, it wrote, was "marked more by
+
+181
+00:06:58,940 --> 00:07:01,890
+pomp than substance." Trump was warm.
+
+182
+00:07:01,980 --> 00:07:03,720
+He said the visit had strengthened his
+
+183
+00:07:03,740 --> 00:07:05,410
+personal rapport with Xi.
+
+184
+00:07:05,740 --> 00:07:08,280
+Beijing, as always, kept its eyes on
+
+185
+00:07:08,300 --> 00:07:11,400
+Taiwan. What it meant: the two biggest
+
+186
+00:07:11,420 --> 00:07:13,480
+powers on Earth are rivals, and they
+
+187
+00:07:13,500 --> 00:07:15,010
+agreed on very little.
+
+188
+00:07:15,260 --> 00:07:17,320
+But they did agree to keep a phone line
+
+189
+00:07:17,340 --> 00:07:19,720
+open for the most dangerous new technology
+
+190
+00:07:19,740 --> 00:07:22,440
+of our time. In twenty twenty-six, that
+
+191
+00:07:22,460 --> 00:07:23,890
+counted as news.
+
+192
+00:07:24,660 --> 00:07:26,970
+Number five. The World Cup.
+
+193
+00:07:27,300 --> 00:07:29,680
+On July nineteenth, at the stadium outside
+
+194
+00:07:29,700 --> 00:07:32,720
+New York, Spain met Argentina in the final
+
+195
+00:07:32,740 --> 00:07:35,600
+of the biggest World Cup ever, the first
+
+196
+00:07:35,620 --> 00:07:37,760
+with forty-eight teams, hosted by the
+
+197
+00:07:37,780 --> 00:07:40,560
+United States, Canada and Mexico.
+
+198
+00:07:40,580 --> 00:07:42,720
+For a hundred and five minutes, there was
+
+199
+00:07:42,740 --> 00:07:45,720
+no goal. Argentina lost Enzo Fernández to
+
+200
+00:07:45,740 --> 00:07:47,680
+a red card late in the game.
+
+201
+00:07:47,700 --> 00:07:50,160
+And then, in the hundred and sixth minute,
+
+202
+00:07:50,180 --> 00:07:52,000
+Ferran Torres scored.
+
+203
+00:07:52,020 --> 00:07:54,920
+Spain won one nil, after extra time.
+
+204
+00:07:54,940 --> 00:07:57,200
+Their second World Cup, sixteen years
+
+205
+00:07:57,220 --> 00:07:58,640
+after their first.
+
+206
+00:07:58,660 --> 00:08:00,680
+The final had a half-time show for the
+
+207
+00:08:00,700 --> 00:08:02,800
+first time in World Cup history, with
+
+208
+00:08:02,820 --> 00:08:06,000
+Madonna, B.T.S., Justin Bieber, Shakira
+
+209
+00:08:06,020 --> 00:08:07,320
+and Burna Boy.
+
+210
+00:08:07,340 --> 00:08:09,440
+Onclusive measured nineteen million
+
+211
+00:08:09,460 --> 00:08:12,040
+mentions on the day of the final alone.
+
+212
+00:08:12,060 --> 00:08:13,170
+And the headlines?
+
+213
+00:08:13,220 --> 00:08:14,560
+America's E.S.P.N.
+
+214
+00:08:14,580 --> 00:08:17,200
+was not impressed by the losers: "Spain's
+
+215
+00:08:17,220 --> 00:08:19,200
+persistence pays off to win twenty
+
+216
+00:08:19,220 --> 00:08:22,090
+twenty-six World Cup as Messi, Argentina
+
+217
+00:08:22,180 --> 00:08:25,280
+exit quietly." Qatar's Al Jazeera told it
+
+218
+00:08:25,300 --> 00:08:28,320
+as a battle: "Spain battle past ten-man
+
+219
+00:08:28,340 --> 00:08:31,040
+Argentina one nil in extra time to win
+
+220
+00:08:31,060 --> 00:08:33,440
+twenty twenty-six World Cup." And in South
+
+221
+00:08:33,460 --> 00:08:34,720
+Africa, I.O.L.
+
+222
+00:08:34,740 --> 00:08:37,440
+went further: "World Cup twenty twenty-six
+
+223
+00:08:37,460 --> 00:08:40,560
+final: Ferran Torres extra-time goal seals
+
+224
+00:08:40,580 --> 00:08:43,680
+glory for Spain as ten-man Argentina melt
+
+225
+00:08:43,700 --> 00:08:46,720
+down." Persistence, a battle, or a
+
+226
+00:08:46,740 --> 00:08:48,490
+meltdown. Same match.
+
+227
+00:08:48,660 --> 00:08:51,600
+Same goal. What it meant: for one evening
+
+228
+00:08:51,620 --> 00:08:54,040
+in July, the whole planet looked at the
+
+229
+00:08:54,060 --> 00:08:56,000
+same screen. In a year like twenty
+
+230
+00:08:56,020 --> 00:08:58,170
+twenty-six, that was rare.
+
+231
+00:08:58,940 --> 00:09:00,370
+Let's stop for a moment.
+
+232
+00:09:00,540 --> 00:09:02,800
+If this countdown is worth your time, give
+
+233
+00:09:02,820 --> 00:09:04,920
+it a like, and subscribe, so you never
+
+234
+00:09:04,940 --> 00:09:06,400
+miss the other headline.
+
+235
+00:09:06,420 --> 00:09:07,640
+And tap the bell.
+
+236
+00:09:07,660 --> 00:09:09,120
+We're halfway there.
+
+237
+00:09:09,140 --> 00:09:11,400
+Five stories to go, and the biggest is
+
+238
+00:09:11,420 --> 00:09:12,450
+still to come.
+
+239
+00:09:13,220 --> 00:09:15,920
+Number six. The elections that changed
+
+240
+00:09:15,940 --> 00:09:18,960
+governments. On April twelfth, Hungary
+
+241
+00:09:18,980 --> 00:09:22,160
+voted. For sixteen years, Viktor Orbán had
+
+242
+00:09:22,180 --> 00:09:24,960
+ruled. He was a close ally of both Donald
+
+243
+00:09:24,980 --> 00:09:27,440
+Trump and Vladimir Putin, and a constant
+
+244
+00:09:27,460 --> 00:09:29,410
+thorn for the European Union.
+
+245
+00:09:29,540 --> 00:09:31,130
+That night, it ended.
+
+246
+00:09:31,380 --> 00:09:34,360
+Péter Magyar, a former Orbán loyalist, led
+
+247
+00:09:34,380 --> 00:09:36,320
+his centre-right Tisza party to a
+
+248
+00:09:36,340 --> 00:09:39,040
+landslide. Fifty-three point six percent
+
+249
+00:09:39,060 --> 00:09:41,120
+of the vote, against thirty-seven point
+
+250
+00:09:41,140 --> 00:09:42,730
+eight for Orbán's Fidesz.
+
+251
+00:09:42,900 --> 00:09:45,530
+A two-thirds majority in parliament.
+
+252
+00:09:45,700 --> 00:09:47,960
+Orbán conceded the same evening.
+
+253
+00:09:47,980 --> 00:09:50,400
+"The election result is painful for us,
+
+254
+00:09:50,420 --> 00:09:52,960
+but clear." The headlines showed what each
+
+255
+00:09:52,980 --> 00:09:54,600
+newsroom thought mattered.
+
+256
+00:09:54,620 --> 00:09:57,360
+Qatar's Al Jazeera: "Peter Magyar wins
+
+257
+00:09:57,380 --> 00:10:00,010
+Hungary election, unseating Viktor Orbán
+
+258
+00:10:00,060 --> 00:10:03,050
+after sixteen years." Reuters, carried by
+
+259
+00:10:03,140 --> 00:10:05,040
+Pakistan's Geo News, made it about
+
+260
+00:10:05,060 --> 00:10:08,160
+America: "Magyar ends Trump-backed Orbán's
+
+261
+00:10:08,180 --> 00:10:10,320
+sixteen-year rule in major Hungary
+
+262
+00:10:10,340 --> 00:10:12,960
+election upset." Britain's Prime Minister,
+
+263
+00:10:12,980 --> 00:10:15,440
+Keir Starmer, called it a historic moment
+
+264
+00:10:15,460 --> 00:10:17,210
+for European democracy.
+
+265
+00:10:17,380 --> 00:10:19,520
+Months later, the new prime minister did
+
+266
+00:10:19,540 --> 00:10:21,290
+something Orbán never did.
+
+267
+00:10:21,460 --> 00:10:23,720
+He travelled to Ukraine, to meet President
+
+268
+00:10:23,740 --> 00:10:26,640
+Zelensky. Ukraine's media called it a new
+
+269
+00:10:26,660 --> 00:10:29,210
+chapter. Hungary was not alone.
+
+270
+00:10:29,380 --> 00:10:32,320
+In Brazil, Luiz Inácio Lula da Silva won
+
+271
+00:10:32,340 --> 00:10:35,040
+re-election. In Serbia, a movement born
+
+272
+00:10:35,060 --> 00:10:37,450
+from student protests won a majority.
+
+273
+00:10:37,700 --> 00:10:40,240
+Onclusive put elections second only to the
+
+274
+00:10:40,260 --> 00:10:42,730
+Iran war in global attention this year.
+
+275
+00:10:43,060 --> 00:10:45,480
+What it meant: in twenty twenty-six,
+
+276
+00:10:45,500 --> 00:10:47,680
+voters in many countries sent the same
+
+277
+00:10:47,700 --> 00:10:49,600
+message. Change.
+
+278
+00:10:49,620 --> 00:10:51,440
+But each country meant something different
+
+279
+00:10:51,460 --> 00:10:52,250
+by it.
+
+280
+00:10:53,020 --> 00:10:54,210
+Number seven.
+
+281
+00:10:54,300 --> 00:10:55,890
+Russia and Ukraine.
+
+282
+00:10:56,220 --> 00:10:58,050
+The war, and the talking.
+
+283
+00:10:58,700 --> 00:11:01,240
+In twenty twenty-six, the war in Ukraine
+
+284
+00:11:01,260 --> 00:11:02,970
+entered its fifth year.
+
+285
+00:11:03,020 --> 00:11:05,610
+And it was fought in two places at once.
+
+286
+00:11:05,660 --> 00:11:08,200
+On the ground and in the sky, with drone
+
+287
+00:11:08,220 --> 00:11:10,200
+raids and missile strikes on Ukraine's
+
+288
+00:11:10,220 --> 00:11:11,890
+power grid as winter came.
+
+289
+00:11:12,140 --> 00:11:14,330
+And at the negotiating table.
+
+290
+00:11:14,460 --> 00:11:16,770
+In December, at the G twenty summit in
+
+291
+00:11:16,860 --> 00:11:19,650
+Miami, Vladimir Putin spoke by video.
+
+292
+00:11:19,740 --> 00:11:22,040
+Speaking about Ukraine, he said, in the
+
+293
+00:11:22,060 --> 00:11:24,200
+English interpretation: "it's not an
+
+294
+00:11:24,220 --> 00:11:26,920
+invasion of Russian troops." Italy's Prime
+
+295
+00:11:26,940 --> 00:11:28,920
+Minister, Giorgia Meloni, answered
+
+296
+00:11:28,940 --> 00:11:31,880
+directly. "That was an invasion."
+
+297
+00:11:31,900 --> 00:11:34,440
+Ukraine's Kyiv Post headlined: "Putin
+
+298
+00:11:34,460 --> 00:11:37,080
+Denies Invasion at G twenty as Western
+
+299
+00:11:37,100 --> 00:11:39,640
+Leaders Push Back." Russia's state news
+
+300
+00:11:39,660 --> 00:11:42,170
+agency TASS led with something else.
+
+301
+00:11:42,220 --> 00:11:44,800
+"Putin's speech at G twenty summit lasted
+
+302
+00:11:44,820 --> 00:11:47,640
+seven point five minutes." That same week,
+
+303
+00:11:47,660 --> 00:11:49,480
+President Trump had announced holiday
+
+304
+00:11:49,500 --> 00:11:52,040
+ceasefires. He said Putin had agreed to
+
+305
+00:11:52,060 --> 00:11:54,680
+them. The Kremlin said Putin had proposed
+
+306
+00:11:54,700 --> 00:11:57,080
+them. Either way, Moscow and Kyiv
+
+307
+00:11:57,100 --> 00:12:00,040
+confirmed three truces: Christmas, New
+
+308
+00:12:00,060 --> 00:12:01,970
+Year, and Orthodox Christmas.
+
+309
+00:12:02,140 --> 00:12:04,200
+And in mid-December came the largest
+
+310
+00:12:04,220 --> 00:12:05,810
+prisoner exchange of the war.
+
+311
+00:12:06,060 --> 00:12:07,960
+Three thousand four hundred and four
+
+312
+00:12:07,980 --> 00:12:10,440
+people, one thousand seven hundred and two
+
+313
+00:12:10,460 --> 00:12:11,730
+from each side.
+
+314
+00:12:11,820 --> 00:12:14,200
+The first truce, for Christmas, runs from
+
+315
+00:12:14,220 --> 00:12:16,040
+midnight Moscow time on December
+
+316
+00:12:16,060 --> 00:12:18,040
+twenty-fourth to midnight on December
+
+317
+00:12:18,060 --> 00:12:19,160
+twenty-sixth.
+
+318
+00:12:19,180 --> 00:12:21,170
+This video goes out in the middle of it.
+
+319
+00:12:21,500 --> 00:12:24,120
+What it meant: twenty twenty-six did not
+
+320
+00:12:24,140 --> 00:12:25,680
+bring peace to Ukraine.
+
+321
+00:12:25,700 --> 00:12:27,960
+But it brought the first pauses in a long
+
+322
+00:12:27,980 --> 00:12:30,760
+time. Whether they hold is the first big
+
+323
+00:12:30,780 --> 00:12:32,770
+story of twenty twenty-seven.
+
+324
+00:12:33,540 --> 00:12:34,610
+Number eight.
+
+325
+00:12:34,660 --> 00:12:36,490
+America's midterms.
+
+326
+00:12:36,580 --> 00:12:39,200
+On November third, Americans voted.
+
+327
+00:12:39,220 --> 00:12:40,970
+More than a hundred and twenty-four
+
+328
+00:12:41,060 --> 00:12:43,690
+million ballots, a record for a midterm
+
+329
+00:12:43,780 --> 00:12:46,160
+election. Republicans went in holding the
+
+330
+00:12:46,180 --> 00:12:48,800
+White House, the Senate and the House.
+
+331
+00:12:48,820 --> 00:12:50,800
+They came out holding only the White
+
+332
+00:12:50,820 --> 00:12:53,520
+House. Democrats won control of both
+
+333
+00:12:53,540 --> 00:12:55,000
+chambers of Congress.
+
+334
+00:12:55,020 --> 00:12:57,530
+In the Senate, they flipped seven seats,
+
+335
+00:12:57,620 --> 00:12:59,440
+including states that had not elected a
+
+336
+00:12:59,460 --> 00:13:01,280
+Democrat in decades.
+
+337
+00:13:01,300 --> 00:13:03,920
+In Texas, James Talarico defeated Ken
+
+338
+00:13:03,940 --> 00:13:06,400
+Paxton, the first Democrat to win a Senate
+
+339
+00:13:06,420 --> 00:13:09,080
+seat there since nineteen eighty-eight.
+
+340
+00:13:09,100 --> 00:13:11,360
+In the House, Democrats were on course for
+
+341
+00:13:11,380 --> 00:13:13,440
+their biggest majority in nearly two
+
+342
+00:13:13,460 --> 00:13:16,410
+decades. The Associated Press headlined:
+
+343
+00:13:16,447 --> 00:13:18,160
+"Democrats Win Control of U.S.
+
+344
+00:13:18,180 --> 00:13:20,800
+House and Senate in Strong Rebuke to Trump
+
+345
+00:13:20,820 --> 00:13:23,640
+and Republicans." Its report said voters
+
+346
+00:13:23,660 --> 00:13:26,160
+were frustrated over high prices, the Iran
+
+347
+00:13:26,180 --> 00:13:28,080
+war, and concerns over government
+
+348
+00:13:28,100 --> 00:13:30,960
+corruption. Republicans saw history at
+
+349
+00:13:30,980 --> 00:13:33,440
+work. House Speaker Mike Johnson said that
+
+350
+00:13:33,460 --> 00:13:35,280
+to keep the House, his party would have
+
+351
+00:13:35,300 --> 00:13:37,600
+had to "defy more than a century of
+
+352
+00:13:37,620 --> 00:13:39,760
+midterm history." President Trump
+
+353
+00:13:39,780 --> 00:13:41,760
+congratulated the Democrats for working
+
+354
+00:13:41,780 --> 00:13:44,080
+hard, and said Republicans struggled
+
+355
+00:13:44,100 --> 00:13:45,690
+because he was not on the ballot.
+
+356
+00:13:45,940 --> 00:13:47,840
+And from Australia, the International
+
+357
+00:13:47,860 --> 00:13:50,480
+Business Times put it this way: "Democrats
+
+358
+00:13:50,500 --> 00:13:52,720
+Flip House and Senate in twenty twenty-six
+
+359
+00:13:52,740 --> 00:13:55,440
+Midterms, Securing Historic Wins Across
+
+360
+00:13:55,460 --> 00:13:58,080
+Red States in Rebuke to Trump." What it
+
+361
+00:13:58,100 --> 00:14:00,800
+meant: for the last two years of his term,
+
+362
+00:14:00,820 --> 00:14:02,320
+President Trump will govern with a
+
+363
+00:14:02,340 --> 00:14:04,800
+Congress controlled by his opponents.
+
+364
+00:14:04,820 --> 00:14:06,890
+Every big decision of twenty twenty-seven
+
+365
+00:14:07,060 --> 00:14:08,570
+now runs through them.
+
+366
+00:14:09,420 --> 00:14:12,280
+Number nine. Venezuela, and the night
+
+367
+00:14:12,300 --> 00:14:13,930
+Maduro was taken.
+
+368
+00:14:14,060 --> 00:14:16,520
+In the early hours of January third, the
+
+369
+00:14:16,540 --> 00:14:18,600
+United States carried out what President
+
+370
+00:14:18,620 --> 00:14:21,160
+Trump called a "large scale strike" on
+
+371
+00:14:21,180 --> 00:14:24,200
+Venezuela. Explosions were reported across
+
+372
+00:14:24,220 --> 00:14:25,720
+Caracas. And U.S.
+
+373
+00:14:25,740 --> 00:14:28,440
+special forces, the Army's Delta Force,
+
+374
+00:14:28,460 --> 00:14:30,600
+captured President Nicolás Maduro and his
+
+375
+00:14:30,620 --> 00:14:32,280
+wife, Cilia Flores.
+
+376
+00:14:32,300 --> 00:14:34,440
+By the afternoon, they were on a U.S.
+
+377
+00:14:34,460 --> 00:14:36,840
+warship. By evening, they were in New
+
+378
+00:14:36,860 --> 00:14:39,240
+York, to face narco-terrorism conspiracy
+
+379
+00:14:39,260 --> 00:14:41,720
+charges. Trump said the United States
+
+380
+00:14:41,740 --> 00:14:44,200
+would "run" Venezuela until there could be
+
+381
+00:14:44,220 --> 00:14:46,360
+"a safe, proper, and judicious
+
+382
+00:14:46,380 --> 00:14:49,000
+transition." In Caracas, Vice President
+
+383
+00:14:49,020 --> 00:14:51,440
+Delcy Rodríguez called it a kidnapping,
+
+384
+00:14:51,460 --> 00:14:53,720
+and said Maduro was the only president of
+
+385
+00:14:53,740 --> 00:14:56,680
+Venezuela. Soon after, Venezuela's Supreme
+
+386
+00:14:56,700 --> 00:14:59,000
+Court ordered her to take over as acting
+
+387
+00:14:59,020 --> 00:15:01,440
+president. The Associated Press headlined
+
+388
+00:15:01,460 --> 00:15:03,080
+the operation: "U.S.
+
+389
+00:15:03,100 --> 00:15:05,360
+captures Venezuela's leader and his wife
+
+390
+00:15:05,380 --> 00:15:07,480
+in stunning operation and plans to
+
+391
+00:15:07,500 --> 00:15:09,880
+prosecute them." China's state agency
+
+392
+00:15:09,900 --> 00:15:12,480
+Xinhua kept its distance, and put Trump in
+
+393
+00:15:12,500 --> 00:15:15,090
+the headline: "Trump says Maduro, his
+
+394
+00:15:15,140 --> 00:15:18,120
+wife, captured, taken out of Venezuela."
+
+395
+00:15:18,140 --> 00:15:20,520
+And Russia's state agency TASS published a
+
+396
+00:15:20,540 --> 00:15:23,160
+factbox. One word in its headline told
+
+397
+00:15:23,180 --> 00:15:26,520
+readers how Moscow saw it: "FACTBOX: Cases
+
+398
+00:15:26,540 --> 00:15:28,920
+of abductions of heads of state." A
+
+399
+00:15:28,940 --> 00:15:30,680
+capture. A claim.
+
+400
+00:15:30,700 --> 00:15:31,810
+An abduction.
+
+401
+00:15:31,900 --> 00:15:34,360
+Same night. What it meant: twenty
+
+402
+00:15:34,380 --> 00:15:36,840
+twenty-six began with America removing a
+
+403
+00:15:36,860 --> 00:15:38,680
+foreign leader by force.
+
+404
+00:15:38,700 --> 00:15:40,760
+For Venezuela, it was the start of a
+
+405
+00:15:40,780 --> 00:15:43,400
+brutal year. Six months later, the same
+
+406
+00:15:43,420 --> 00:15:45,520
+country was hit by the earthquakes in our
+
+407
+00:15:45,540 --> 00:15:46,450
+number two.
+
+408
+00:15:47,220 --> 00:15:50,330
+Number ten. The biggest story of the year.
+
+409
+00:15:50,580 --> 00:15:53,530
+The Iran war, and the Strait of Hormuz.
+
+410
+00:15:53,700 --> 00:15:55,760
+On February twenty-eighth, the United
+
+411
+00:15:55,780 --> 00:15:58,090
+States and Israel launched strikes on
+
+412
+00:15:58,180 --> 00:16:00,560
+Iran. The Pentagon named its mission
+
+413
+00:16:00,580 --> 00:16:02,410
+Operation Epic Fury.
+
+414
+00:16:02,660 --> 00:16:05,120
+Israel's military said about two hundred
+
+415
+00:16:05,140 --> 00:16:07,840
+jets hit nearly five hundred targets.
+
+416
+00:16:07,860 --> 00:16:10,170
+Explosions were reported in Tehran.
+
+417
+00:16:10,420 --> 00:16:13,600
+Iran fired back, at Israel and at American
+
+418
+00:16:13,620 --> 00:16:15,210
+bases across the Gulf.
+
+419
+00:16:15,380 --> 00:16:17,600
+By that evening, President Trump declared
+
+420
+00:16:17,620 --> 00:16:20,160
+that Iran's Supreme Leader, Ayatollah Ali
+
+421
+00:16:20,180 --> 00:16:22,090
+Khamenei, had been killed.
+
+422
+00:16:22,180 --> 00:16:24,410
+The headlines that day said it all.
+
+423
+00:16:24,500 --> 00:16:26,880
+America's Christian Science Monitor:
+
+424
+00:16:26,900 --> 00:16:29,520
+"Israel and US launch strikes on Iran,
+
+425
+00:16:29,540 --> 00:16:32,090
+pushing Middle East into new conflict."
+
+426
+00:16:32,180 --> 00:16:35,360
+Pakistan's Dawn: "War returns to Iran with
+
+427
+00:16:35,380 --> 00:16:38,480
+Israel, US strikes." And Iran's state
+
+428
+00:16:38,500 --> 00:16:41,280
+broadcaster Press TV: "I.R.G.C.
+
+429
+00:16:41,300 --> 00:16:42,720
+Navy pounds U.S.
+
+430
+00:16:42,740 --> 00:16:44,960
+M.S.T. ship with a volley of missiles
+
+431
+00:16:44,980 --> 00:16:48,490
+after Israeli-US aggression." Strikes.
+
+432
+00:16:48,580 --> 00:16:50,450
+War. Aggression.
+
+433
+00:16:50,580 --> 00:16:52,570
+Then the war moved to the sea.
+
+434
+00:16:52,820 --> 00:16:55,050
+On April thirteenth, after talks in
+
+435
+00:16:55,180 --> 00:16:56,720
+Pakistan failed, the U.S.
+
+436
+00:16:56,740 --> 00:16:59,450
+Navy began a blockade of Iranian ports.
+
+437
+00:16:59,620 --> 00:17:02,680
+Oil jumped. The blockade paused in June,
+
+438
+00:17:02,700 --> 00:17:04,090
+and returned in July.
+
+439
+00:17:04,260 --> 00:17:05,920
+By December third, U.S.
+
+440
+00:17:05,940 --> 00:17:08,000
+Central Command said its forces had turned
+
+441
+00:17:08,020 --> 00:17:09,840
+back one hundred and sixty-three
+
+442
+00:17:09,860 --> 00:17:11,090
+commercial ships.
+
+443
+00:17:11,140 --> 00:17:13,120
+Washington called it an "ironclad
+
+444
+00:17:13,140 --> 00:17:16,000
+blockade." Press TV called it "an illegal
+
+445
+00:17:16,020 --> 00:17:18,480
+blockade." In mid-December, Reuters
+
+446
+00:17:18,500 --> 00:17:20,960
+reported that Iran hit at least eight oil
+
+447
+00:17:20,980 --> 00:17:23,520
+tankers in a single day, a record for the
+
+448
+00:17:23,540 --> 00:17:26,640
+war. Press TV said tankers on unauthorized
+
+449
+00:17:26,660 --> 00:17:28,450
+routes had struck mines.
+
+450
+00:17:28,500 --> 00:17:30,810
+Onclusive counted more than three hundred
+
+451
+00:17:30,980 --> 00:17:33,200
+million social media mentions of the Iran
+
+452
+00:17:33,220 --> 00:17:35,250
+war and the Hormuz crisis.
+
+453
+00:17:35,300 --> 00:17:37,090
+Nothing else came close.
+
+454
+00:17:37,220 --> 00:17:39,920
+What it meant: one war touched almost
+
+455
+00:17:39,940 --> 00:17:41,960
+everyone. The price of fuel.
+
+456
+00:17:41,980 --> 00:17:43,067
+The shipping lanes.
+
+457
+00:17:43,087 --> 00:17:44,360
+The American election.
+
+458
+00:17:44,380 --> 00:17:46,880
+The talks between Washington and Beijing.
+
+459
+00:17:46,900 --> 00:17:49,200
+In twenty twenty-six, all roads led
+
+460
+00:17:49,220 --> 00:17:50,890
+through the Strait of Hormuz.
+
+461
+00:17:51,660 --> 00:17:53,890
+So that was twenty twenty-six.
+
+462
+00:17:54,060 --> 00:17:57,080
+Ten stories. And in every one, the same
+
+463
+00:17:57,100 --> 00:17:59,560
+lesson. The facts were the same.
+
+464
+00:17:59,580 --> 00:18:01,370
+The headlines were not.
+
+465
+00:18:01,420 --> 00:18:03,050
+Did we get the order right?
+
+466
+00:18:03,100 --> 00:18:05,320
+Which story should have been number one?
+
+467
+00:18:05,340 --> 00:18:06,730
+Tell us in the comments.
+
+468
+00:18:06,780 --> 00:18:09,040
+Before you go, subscribe, and tap the
+
+469
+00:18:09,060 --> 00:18:11,160
+bell, so you never miss the other headline
+
+470
+00:18:11,180 --> 00:18:12,800
+in twenty twenty-seven.
+
+471
+00:18:12,820 --> 00:18:14,600
+This was Other Headlines.
+
+472
+00:18:14,620 --> 00:18:17,010
+Same story. Different headlines.
